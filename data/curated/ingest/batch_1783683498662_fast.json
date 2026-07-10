@@ -1,0 +1,12 @@
+{
+  "batch_id": "batch_1783683498662_fast",
+  "stats": {
+    "record_count": 100,
+    "total_passages": 15000,
+    "avg_passages": 150.0,
+    "dominant_mode": {
+      "mode": "Metro",
+      "passages": 15000
+    }
+  }
+}

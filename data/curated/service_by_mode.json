@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "Bus",
+    "passages": 30603,
+    "stop_count": 7353,
+    "line_count": 1292
+  },
+  {
+    "mode": "Métro",
+    "passages": 3877,
+    "stop_count": 180,
+    "line_count": 16
+  },
+  {
+    "mode": "Tramway",
+    "passages": 1669,
+    "stop_count": 148,
+    "line_count": 14
+  },
+  {
+    "mode": "Train",
+    "passages": 1431,
+    "stop_count": 158,
+    "line_count": 22
+  },
+  {
+    "mode": "Funiculaire",
+    "passages": 60,
+    "stop_count": 1,
+    "line_count": 1
+  }
+]

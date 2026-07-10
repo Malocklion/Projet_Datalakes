@@ -1,0 +1,15 @@
+[
+  {
+    "stop_id": "",
+    "stop_name": "Chatelet",
+    "line_id": "",
+    "line_name": "",
+    "mode": "Metro",
+    "city": "",
+    "hour": 8,
+    "passages": 150,
+    "lat": null,
+    "lon": null,
+    "ingested_at": "2026-07-10T11:38:13.562246+00:00"
+  }
+]

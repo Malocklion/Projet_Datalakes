@@ -1,0 +1,514 @@
+{
+  "source": "Ile-de-France Mobilites Open Data",
+  "dataset_id": "emission-de-co2e-par-voyageur-kilometre-sur-le-reseau",
+  "downloaded_at": "2026-07-06T20:24:28.433Z",
+  "total_available": 56,
+  "stored_records": 56,
+  "description": "Facteurs d'emission CO2e par ligne et par mode.",
+  "records": [
+    {
+      "transportmode": "rail",
+      "id_line": "C01731",
+      "name_line": "R",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 6.6,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01372",
+      "name_line": "2",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01843",
+      "name_line": "T4",
+      "co2e_voy_km": "3.4",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01745",
+      "name_line": "TER Bourgogne - Franche-Comté",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01373",
+      "name_line": "3",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01378",
+      "name_line": "8",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01381",
+      "name_line": "11",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01727",
+      "name_line": "C",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 5.5,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01795",
+      "name_line": "T8",
+      "co2e_voy_km": "3.1",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "bus",
+      "id_line": "NA",
+      "name_line": "NA",
+      "co2e_voy_km": "NA",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 92,
+      "source": "Base Carbone Ademe (\"Autobus, Gazole, Courte distance\")",
+      "lien_source": "https://base-empreinte.ademe.fr/documentation/base-carbone"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01377",
+      "name_line": "7",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01391",
+      "name_line": "T3a",
+      "co2e_voy_km": "3.1",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01999",
+      "name_line": "T11",
+      "co2e_voy_km": "3.4",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01748",
+      "name_line": "TER Normandie",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01388",
+      "name_line": "ORLYVAL",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": null,
+      "lien_source": null
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01739",
+      "name_line": "J",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 6.6,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01389",
+      "name_line": "T1",
+      "co2e_voy_km": "3.1",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01774",
+      "name_line": "T7",
+      "co2e_voy_km": "3.1",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01379",
+      "name_line": "9",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01747",
+      "name_line": "TER Grand-Est",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C00563",
+      "name_line": "CDG VAL",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": null,
+      "lien_source": null
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01376",
+      "name_line": "6",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01380",
+      "name_line": "10",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01371",
+      "name_line": "1",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C02317",
+      "name_line": "T9",
+      "co2e_voy_km": "3.4",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": null,
+      "lien_source": null
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01728",
+      "name_line": "D",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 5.5,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01857",
+      "name_line": "TER Centre - Val-de-Loire",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01684",
+      "name_line": "T5",
+      "co2e_voy_km": "3.1",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01730",
+      "name_line": "P",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 6.6,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C02372",
+      "name_line": "TER Hauts-de-France",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C02528",
+      "name_line": "T10",
+      "co2e_voy_km": "3.4",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": null,
+      "lien_source": null
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01740",
+      "name_line": "L",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 6.6,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01374",
+      "name_line": "4",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01679",
+      "name_line": "T3b",
+      "co2e_voy_km": "3.1",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01390",
+      "name_line": "T2",
+      "co2e_voy_km": "3.1",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01744",
+      "name_line": "TER Centre - Val de Loire",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01746",
+      "name_line": "TER Hauts-de-France",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01743",
+      "name_line": "B",
+      "co2e_voy_km": "3.9",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 5.5,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01729",
+      "name_line": "E",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 5.5,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01742",
+      "name_line": "A",
+      "co2e_voy_km": "3.9",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 5.5,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01738",
+      "name_line": "K",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 6.6,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01863",
+      "name_line": "TER Hauts-de-France",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C02368",
+      "name_line": "TER Centre - Val de Loire",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01375",
+      "name_line": "5",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01737",
+      "name_line": "H",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 6.6,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01736",
+      "name_line": "N",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 6.6,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C02375",
+      "name_line": "TER Normandie",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01386",
+      "name_line": "3B",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C02344",
+      "name_line": "T13",
+      "co2e_voy_km": "3.4",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C01741",
+      "name_line": "U",
+      "co2e_voy_km": "6.6",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 6.6,
+      "source": "Transilien 2019",
+      "lien_source": "https://www.transilien.com/fr/page-corporate/calcul-emissions-co2"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01387",
+      "name_line": "7B",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01382",
+      "name_line": "12",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01383",
+      "name_line": "13",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "metro",
+      "id_line": "C01384",
+      "name_line": "14",
+      "co2e_voy_km": "3.8",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.8,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    },
+    {
+      "transportmode": "rail",
+      "id_line": "C02370",
+      "name_line": "TER Normandie",
+      "co2e_voy_km": "26.93",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 26.93,
+      "source": "SNCF 2019",
+      "lien_source": "https://www.sncf-connect.com/train/eco-responsable"
+    },
+    {
+      "transportmode": "tram",
+      "id_line": "C01794",
+      "name_line": "T6",
+      "co2e_voy_km": "3.1",
+      "co2e_voy_km_par_mode_de_transport_medias_idfm": 3.2,
+      "source": "RATP 2019",
+      "lien_source": "https://www.ratp.fr/aide-contact/questions/calculer-son-empreinte-carbone"
+    }
+  ]
+}

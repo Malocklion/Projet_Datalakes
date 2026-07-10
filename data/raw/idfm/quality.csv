@@ -1,0 +1,115 @@
+operateur;dsp;indicateur;mode;groupe_de_lignes;id_line;ligne;annee;resultat
+SNCF;;Indicateur Global de Perception;RER;;C01743;RER B;2024;73.4439
+SNCF;;Indicateur Global de Perception;RER;;C01729;RER E;2024;76.2664
+SNCF;;Indicateur Global de Perception;Train;;C01738;Ligne K;2024;82.2709
+RATP;;Indicateur Global de Perception;RER;;C01743;RER B;2024;80.9101
+RATP;;Indicateur Global de Perception;Métro;;C01375;Métro 5;2024;86.9954
+RATP;;Indicateur Global de Perception;Métro;;"C01377;C01387";Métro 7/7bis;2024;82.0983
+RATP;;Indicateur Global de Perception;Métro;;C01379;Métro 9;2024;86.3719
+RATP;;Indicateur Global de Perception;Tramway;;C01684;Tramway T5;2024;89.7906
+SNCF;;Indicateur Global de Perception;RER;;C01743;RER B;2025;76.4042
+SNCF;;Indicateur Global de Perception;RER;;C01729;RER E;2025;76.7058
+SNCF;;Indicateur Global de Perception;Train;;C01740;Ligne R;2025;81.6288
+SNCF;;Indicateur Global de Perception;Tram-train;;C01843;Ligne T4;2025;80.472
+RATP;;Indicateur Global de Perception;Métro;;C01382;Métro 12;2025;86.4871
+RATP;;Indicateur Global de Perception;Métro;;C01374;Métro 4;2025;89.4726
+RATP;;Indicateur Global de Perception;Métro;;"C01377;C01387";Métro 7/7bis;2025;82.5923
+RATP;;Indicateur Global de Perception;Métro;;C01379;Métro 9;2025;88.224
+Transdev;19;Indicateur Global de Perception;Bus;Sénart;;;2025;84.1
+Keolis;13;Indicateur Global de Perception;Bus;Pays Briard;;;2025;78.2
+Keolis;33;Indicateur Global de Perception;Bus;Argenteuil - Boucles de Seine;;;2025;79.3
+RATP Cap;37;Indicateur Global de Perception;Tramway;;C02528;Tramway T10;2025;84.4
+SNCF;;Indicateur Global de Perception;Train;;C01730;Ligne H;2024;81.4952
+SNCF;;Indicateur Global de Perception;Train;;C01737;Ligne L;2024;83.4098
+SNCF;;Indicateur Global de Perception;Train;;C01730;Ligne P;2024;78.876
+SNCF;;Indicateur Global de Perception;Train;;C01741;Ligne U;2024;82.7547
+SNCF;;Indicateur Global de Perception;Tram-train;;C01843;Ligne T4;2024;81.7748
+RATP;;Indicateur Global de Perception;Métro;;C01382;Métro 12;2024;87.5346
+RATP;;Indicateur Global de Perception;Métro;;C01384;Métro 14;2024;93.2357
+RATP;;Indicateur Global de Perception;Métro;;C01372;Métro 2;2024;86.1005
+RATP;;Indicateur Global de Perception;Métro;;"C01373;C01386";Métro 3/3bis;2024;86.8065
+RATP;;Indicateur Global de Perception;Tramway;;C01389;Tramway T1;2024;74.6833
+RATP;;Indicateur Global de Perception;Tramway;;C01679;Tramway T3b;2024;85.3862
+RATP;;Indicateur Global de Perception;Tramway;;C01774;Tramway T7;2024;90.3855
+Lacroix-Savac;2;Indicateur Global de Perception;Bus;Rives de l'Oise;;;2024;83.3324600040161
+Transdev;10;Indicateur Global de Perception;Bus;Marne-La-Vallée;;;2024;85.949944602546
+Keolis;23;Indicateur Global de Perception;Bus;Centre Essonne;;;2024;76.29492601943521
+SNCF;;Indicateur Global de Perception;RER;;C01728;RER D;2025;73.5287
+SNCF;;Indicateur Global de Perception;Train;;C01730;Ligne H;2025;83.2501
+SNCF;;Indicateur Global de Perception;Train;;C01741;Ligne U;2025;84.1377
+RATP;;Indicateur Global de Perception;Métro;;C01371;Métro 1;2025;92.2443
+RATP;;Indicateur Global de Perception;Métro;;C01380;Métro 10;2025;86.2079
+RATP;;Indicateur Global de Perception;Métro;;C01383;Métro 13;2025;81.2573
+RATP;;Indicateur Global de Perception;Tramway;;C01684;Tramway T5;2025;89.9541
+RATP;;Indicateur Global de Perception;Tramway;;C01794;Tramway T6;2025;91.4191
+RATP;;Indicateur Global de Perception;Tramway;;C01774;Tramway T7;2025;91.2811
+Lacroix-Savac;38;Indicateur Global de Perception;Bus;Grand Ouest;;;2025;85.1
+SNCF;;Indicateur Global de Perception;RER;;C01728;RER D;2024;73.6797
+SNCF;;Indicateur Global de Perception;Train;;C01731;Ligne J;2024;79.8362
+SNCF;;Indicateur Global de Perception;Train;;C01736;Ligne N;2024;84.0545
+SNCF;;Indicateur Global de Perception;Tram-train;;C02529;Ligne T12;2024;76.7156
+RATP;;Indicateur Global de Perception;Métro;;C01371;Métro 1;2024;90.5663
+Keolis;13;Indicateur Global de Perception;Bus;Pays Briard;;;2024;77.62565260147551
+Transdev;19;Indicateur Global de Perception;Bus;Sénart;;;2024;83.43556582346659
+Keolis;33;Indicateur Global de Perception;Bus;Argenteuil - Boucles de Seine;;;2024;77.7633917454711
+RATP Cap IDF;37 bus;Indicateur Global de Perception;Bus;Bièvre - Tram 10;;;2024;83.488989241959
+Lacroix-Savac;38;Indicateur Global de Perception;Bus;Grand Ouest;;;2024;82.08995107180141
+SNCF;;Indicateur Global de Perception;RER;;C01742;RER A;2025;81.169
+SNCF;;Indicateur Global de Perception;RER;;C01727;RER C;2025;78.2981
+SNCF;;Indicateur Global de Perception;Train;;C01731;Ligne J;2025;81.4333
+SNCF;;Indicateur Global de Perception;Train;;C01737;Ligne L;2025;84.5454
+RATP;;Indicateur Global de Perception;Métro;;C01372;Métro 2;2025;88.5014
+RATP;;Indicateur Global de Perception;Métro;;C01375;Métro 5;2025;87.7101
+RATP;;Indicateur Global de Perception;Métro;;C01378;Métro 8;2025;82.7325
+RATP;;Indicateur Global de Perception;Tramway;;C01391;Tramway T3a;2025;86.6314
+RATP;;Indicateur Global de Perception;Bus;BUS Paris;;;2025;85.8576
+Transdev;10;Indicateur Global de Perception;Bus;Marne-La-Vallée;;;2025;88.2
+Transdev;7;Indicateur Global de Perception;Bus;Terre d'Envol;;;2025;78.9
+Keolis;3;Indicateur Global de Perception;Bus;Vallée de l'Oise;;;2025;81
+Keolis;23;Indicateur Global de Perception;Bus;Centre Essonne;;;2025;71.5
+SNCF;;Indicateur Global de Perception;RER;;C01742;RER A;2024;80.3285
+SNCF;;Indicateur Global de Perception;Tram-train;;C01999;Ligne T11;2024;88.5082
+RATP;;Indicateur Global de Perception;Métro;;C01381;Métro 11;2024;87.596
+RATP;;Indicateur Global de Perception;Tramway;;C01390;Tramway T2;2024;88.0739
+RATP;;Indicateur Global de Perception;Tramway;;C01391;Tramway T3a;2024;88.8281
+RATP;;Indicateur Global de Perception;Bus;BUS Paris;;;2024;84.6134
+Keolis;3;Indicateur Global de Perception;Bus;Vallée de l'Oise;;;2024;78.3276493917487
+Transdev;7;Indicateur Global de Perception;Bus;Terre d'Envol;;;2024;77.5673841198153
+Keolis;22 Bus;Indicateur Global de Perception;Bus;Seine Grand Orly - Tram 9;;;2024;84.5498444208359
+Lacroix-Savac;29;Indicateur Global de Perception;Bus;Saint-Quentin-en-Yvelines;;;2024;82.659694292118
+Transdev;30;Indicateur Global de Perception;Bus;Sud Yvelines;;;2024;85.9871659582204
+Keolis;22 - TRAM;Indicateur Global de Perception;Tramway;;C02317;Tramway T9;2024;86.4122048953108
+SNCF;;Indicateur Global de Perception;Train;;C01738;Ligne N;2025;85.7746
+SNCF;;Indicateur Global de Perception;Tram-train;;C02344;Ligne T13;2025;87.105
+RATP;;Indicateur Global de Perception;RER;;C01743;RER B;2025;81.7525
+RATP;;Indicateur Global de Perception;Métro;;C01384;Métro 14;2025;92.6308
+RATP;;Indicateur Global de Perception;Métro;;C01376;Métro 6;2025;86.8199
+RATP;;Indicateur Global de Perception;Tramway;;C01389;Tramway T1;2025;81.6701
+RATP;;Indicateur Global de Perception;Tramway;;C01390;Tramway T2;2025;89.3448
+RATP;;Indicateur Global de Perception;Bus;BUS Petite Couronne;;;2025;85.43
+Lacroix-Savac;2;Indicateur Global de Perception;Bus;Rives de l'Oise;;;2025;80.8
+Transdev;30;Indicateur Global de Perception;Bus;Sud Yvelines;;;2025;85
+SNCF;;Indicateur Global de Perception;RER;;C01727;RER C;2024;75.9945
+SNCF;;Indicateur Global de Perception;Train;;C01731;Ligne R;2024;81.4015
+SNCF;;Indicateur Global de Perception;Tram-train;;C02344;Ligne T13;2024;84.2834
+RATP;;Indicateur Global de Perception;RER;;C01742;RER A;2024;85.098
+RATP;;Indicateur Global de Perception;Métro;;C01380;Métro 10;2024;84.3761
+RATP;;Indicateur Global de Perception;Métro;;C01383;Métro 13;2024;79.0443
+RATP;;Indicateur Global de Perception;Métro;;C01374;Métro 4;2024;87.8328
+RATP;;Indicateur Global de Perception;Métro;;C01376;Métro 6;2024;88.1322
+RATP;;Indicateur Global de Perception;Métro;;C01378;Métro 8;2024;80.3378
+RATP;;Indicateur Global de Perception;Tramway;;C01794;Tramway T6;2024;90.8948
+RATP;;Indicateur Global de Perception;Tramway;;C01795;Tramway T8;2024;88.8517
+RATP;;Indicateur Global de Perception;Bus;BUS Petite Couronne;;;2024;84.0927
+RATP Cap IDF;37 - TRAM;Indicateur Global de Perception;Tramway;;C02528;Tramway T10;2024;92.0155205418446
+SNCF;;Indicateur Global de Perception;Train;;C01736;Ligne K;2025;83.0681
+SNCF;;Indicateur Global de Perception;Train;;C01739;Ligne P;2025;79.0285
+SNCF;;Indicateur Global de Perception;Tram-train;;C01999;Ligne T11;2025;86.9578
+SNCF;;Indicateur Global de Perception;Tram-train;;C02529;Ligne T12;2025;79.8987
+RATP;;Indicateur Global de Perception;RER;;C01742;RER A;2025;86.6666
+RATP;;Indicateur Global de Perception;Métro;;C01381;Métro 11;2025;90.4681
+RATP;;Indicateur Global de Perception;Métro;;"C01373;C01386";Métro 3/3bis;2025;87.8672
+RATP;;Indicateur Global de Perception;Tramway;;C01679;Tramway T3b;2025;87.3441
+RATP;;Indicateur Global de Perception;Tramway;;C01795;Tramway T8;2025;87.7134
+Lacroix-Savac;29;Indicateur Global de Perception;Bus;Saint-Quentin-en-Yvelines;;;2025;84.4
+Keolis;22;Indicateur Global de Perception;Tramway;;C02317;Tramway T9;2025;85

@@ -1,0 +1,338 @@
+[
+  {
+    "mode": "rail",
+    "line_id": "C01731",
+    "line_name": "R",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01372",
+    "line_name": "2",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01843",
+    "line_name": "T4",
+    "co2e_g_per_passenger_km": 3.4
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01745",
+    "line_name": "TER Bourgogne - Franche-Comté",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01373",
+    "line_name": "3",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01378",
+    "line_name": "8",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01381",
+    "line_name": "11",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01727",
+    "line_name": "C",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01795",
+    "line_name": "T8",
+    "co2e_g_per_passenger_km": 3.1
+  },
+  {
+    "mode": "bus",
+    "line_id": NaN,
+    "line_name": NaN,
+    "co2e_g_per_passenger_km": NaN
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01377",
+    "line_name": "7",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01391",
+    "line_name": "T3a",
+    "co2e_g_per_passenger_km": 3.1
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01999",
+    "line_name": "T11",
+    "co2e_g_per_passenger_km": 3.4
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01748",
+    "line_name": "TER Normandie",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01388",
+    "line_name": "ORLYVAL",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01739",
+    "line_name": "J",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01389",
+    "line_name": "T1",
+    "co2e_g_per_passenger_km": 3.1
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01774",
+    "line_name": "T7",
+    "co2e_g_per_passenger_km": 3.1
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01379",
+    "line_name": "9",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01747",
+    "line_name": "TER Grand-Est",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "rail",
+    "line_id": "C00563",
+    "line_name": "CDG VAL",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01376",
+    "line_name": "6",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01380",
+    "line_name": "10",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01371",
+    "line_name": "1",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "tram",
+    "line_id": "C02317",
+    "line_name": "T9",
+    "co2e_g_per_passenger_km": 3.4
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01728",
+    "line_name": "D",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01857",
+    "line_name": "TER Centre - Val-de-Loire",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01684",
+    "line_name": "T5",
+    "co2e_g_per_passenger_km": 3.1
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01730",
+    "line_name": "P",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "rail",
+    "line_id": "C02372",
+    "line_name": "TER Hauts-de-France",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "tram",
+    "line_id": "C02528",
+    "line_name": "T10",
+    "co2e_g_per_passenger_km": 3.4
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01740",
+    "line_name": "L",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01374",
+    "line_name": "4",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01679",
+    "line_name": "T3b",
+    "co2e_g_per_passenger_km": 3.1
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01390",
+    "line_name": "T2",
+    "co2e_g_per_passenger_km": 3.1
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01744",
+    "line_name": "TER Centre - Val de Loire",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01746",
+    "line_name": "TER Hauts-de-France",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01743",
+    "line_name": "B",
+    "co2e_g_per_passenger_km": 3.9
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01729",
+    "line_name": "E",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01742",
+    "line_name": "A",
+    "co2e_g_per_passenger_km": 3.9
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01738",
+    "line_name": "K",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01863",
+    "line_name": "TER Hauts-de-France",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "rail",
+    "line_id": "C02368",
+    "line_name": "TER Centre - Val de Loire",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01375",
+    "line_name": "5",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01737",
+    "line_name": "H",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01736",
+    "line_name": "N",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "rail",
+    "line_id": "C02375",
+    "line_name": "TER Normandie",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01386",
+    "line_name": "3B",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "tram",
+    "line_id": "C02344",
+    "line_name": "T13",
+    "co2e_g_per_passenger_km": 3.4
+  },
+  {
+    "mode": "rail",
+    "line_id": "C01741",
+    "line_name": "U",
+    "co2e_g_per_passenger_km": 6.6
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01387",
+    "line_name": "7B",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01382",
+    "line_name": "12",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01383",
+    "line_name": "13",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "metro",
+    "line_id": "C01384",
+    "line_name": "14",
+    "co2e_g_per_passenger_km": 3.8
+  },
+  {
+    "mode": "rail",
+    "line_id": "C02370",
+    "line_name": "TER Normandie",
+    "co2e_g_per_passenger_km": 26.93
+  },
+  {
+    "mode": "tram",
+    "line_id": "C01794",
+    "line_name": "T6",
+    "co2e_g_per_passenger_km": 3.1
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "idfm_base_url": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets",
+  "local_file_datasets": [
+    "data/local/offer_by_hour.csv",
+    "data/local/co2_emissions_by_line.csv"
+  ],
+  "weather_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8566&longitude=2.3522&start_date=2025-04-01&end_date=2025-06-30&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&timezone=Europe%2FParis",
+  "datasets": [
+    {
+      "name": "lines",
+      "id": "referentiel-des-lignes",
+      "max_records": 2200,
+      "description": "Lignes commerciales de transport en commun en Ile-de-France."
+    },
+    {
+      "name": "stops",
+      "id": "arrets",
+      "max_records": 6000,
+      "description": "Arrets de reference du reseau francilien."
+    },
+    {
+      "name": "validation_profiles",
+      "id": "validations-reseau-ferre-profils-horaires-par-jour-type-4eme-trimestre",
+      "max_records": 10000,
+      "description": "Profils horaires de validation sur le reseau ferre."
+    },
+    {
+      "name": "daily_validations",
+      "id": "validations-reseau-ferre-nombre-validations-par-jour-2eme-trimestre",
+      "max_records": 10000,
+      "description": "Nombre de validations par jour et par station sur le reseau ferre."
+    },
+    {
+      "name": "quality",
+      "id": "indicateurs-de-perception-qs",
+      "max_records": 200,
+      "description": "Indicateurs annuels de perception de la qualite de service."
+    }
+  ]
+}

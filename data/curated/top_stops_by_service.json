@@ -1,0 +1,142 @@
+[
+  {
+    "stop_name": "Gare du Nord",
+    "city": "Paris 10e Arrondissement",
+    "passages": 110,
+    "lat": 48.88230685842714,
+    "lon": 2.356693437528564
+  },
+  {
+    "stop_name": "Charles de Gaulle - Etoile",
+    "city": "Paris 17e Arrondissement",
+    "passages": 88,
+    "lat": 48.87499457617108,
+    "lon": 2.2958117752357627
+  },
+  {
+    "stop_name": "Liège",
+    "city": "Paris 8e Arrondissement",
+    "passages": 86,
+    "lat": 48.87971082693934,
+    "lon": 2.3269450274387555
+  },
+  {
+    "stop_name": "Malakoff - Plateau de Vanves",
+    "city": "Malakoff",
+    "passages": 85,
+    "lat": 48.82214529059278,
+    "lon": 2.2984111759006174
+  },
+  {
+    "stop_name": "Etienne Marcel",
+    "city": "Paris 1er Arrondissement",
+    "passages": 83,
+    "lat": 48.86370301202431,
+    "lon": 2.3489761968791085
+  },
+  {
+    "stop_name": "Porte de Vanves",
+    "city": "Paris 14e Arrondissement",
+    "passages": 80,
+    "lat": 48.82659322672426,
+    "lon": 2.305428527312752
+  },
+  {
+    "stop_name": "Bel-Air",
+    "city": "Paris 12e Arrondissement",
+    "passages": 78,
+    "lat": 48.84142733223358,
+    "lon": 2.400867131995259
+  },
+  {
+    "stop_name": "Dupleix",
+    "city": "Paris 15e Arrondissement",
+    "passages": 76,
+    "lat": 48.851415496396285,
+    "lon": 2.291565028382767
+  },
+  {
+    "stop_name": "Pont de Sèvres",
+    "city": "Boulogne-Billancourt",
+    "passages": 74,
+    "lat": 48.83000736240505,
+    "lon": 2.231344823342413
+  },
+  {
+    "stop_name": "Villiers",
+    "city": "Paris 8e Arrondissement",
+    "passages": 72,
+    "lat": 48.881153980760416,
+    "lon": 2.3157901685080926
+  },
+  {
+    "stop_name": "Alma - Marceau",
+    "city": "Paris 16e Arrondissement",
+    "passages": 67,
+    "lat": 48.86464714790582,
+    "lon": 2.30110435239267
+  },
+  {
+    "stop_name": "Porte de Clichy",
+    "city": "Paris 17e Arrondissement",
+    "passages": 64,
+    "lat": 48.89443128801746,
+    "lon": 2.31320835075881
+  },
+  {
+    "stop_name": "Quatre Septembre",
+    "city": "Paris 2e Arrondissement",
+    "passages": 63,
+    "lat": 48.86965909738424,
+    "lon": 2.3363187355954875
+  },
+  {
+    "stop_name": "République",
+    "city": "Paris 3e Arrondissement",
+    "passages": 63,
+    "lat": 48.86739447922248,
+    "lon": 2.3631211111325285
+  },
+  {
+    "stop_name": "Pont de Levallois - Bécon",
+    "city": "Levallois-Perret",
+    "passages": 61,
+    "lat": 48.89718710383118,
+    "lon": 2.280180198501724
+  },
+  {
+    "stop_name": "Funiculaire Gare haute",
+    "city": "Paris 18e Arrondissement",
+    "passages": 60,
+    "lat": 48.88557568111788,
+    "lon": 2.3425388636758395
+  },
+  {
+    "stop_name": "Gare d'Austerlitz",
+    "city": "Paris 13e Arrondissement",
+    "passages": 60,
+    "lat": 48.84235503507328,
+    "lon": 2.364530764084249
+  },
+  {
+    "stop_name": "Campo-Formio",
+    "city": "Paris 13e Arrondissement",
+    "passages": 59,
+    "lat": 48.83559543123327,
+    "lon": 2.358468834639247
+  },
+  {
+    "stop_name": "Parc de Saint-Cloud",
+    "city": "Saint-Cloud",
+    "passages": 58,
+    "lat": 48.84302497276081,
+    "lon": 2.222159701114625
+  },
+  {
+    "stop_name": "Saint-Augustin",
+    "city": "Paris 8e Arrondissement",
+    "passages": 56,
+    "lat": 48.87454661293485,
+    "lon": 2.3210135978086
+  }
+]

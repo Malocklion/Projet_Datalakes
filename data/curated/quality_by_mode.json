@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "Bus",
+    "average_score": 81.98,
+    "measures": 28
+  },
+  {
+    "mode": "Métro",
+    "average_score": 86.79,
+    "measures": 28
+  },
+  {
+    "mode": "RER",
+    "average_score": 78.59,
+    "measures": 14
+  },
+  {
+    "mode": "Train",
+    "average_score": 82.31,
+    "measures": 16
+  },
+  {
+    "mode": "Tram-train",
+    "average_score": 83.21,
+    "measures": 8
+  },
+  {
+    "mode": "Tramway",
+    "average_score": 87.5,
+    "measures": 20
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "mode": "Tramway",
+    "algorithm": "Linear Regression (OLS)",
+    "slope": -0.2181,
+    "intercept": 12.4052,
+    "r2": 0.0939,
+    "training_points": 181,
+    "predicted_peak_hour": 0,
+    "predicted_peak_passages": 12,
+    "hourly_predictions": [
+      {
+        "hour": 0,
+        "predicted_passages": 12
+      },
+      {
+        "hour": 1,
+        "predicted_passages": 12
+      },
+      {
+        "hour": 2,
+        "predicted_passages": 12
+      },
+      {
+        "hour": 3,
+        "predicted_passages": 12
+      },
+      {
+        "hour": 4,
+        "predicted_passages": 12
+      },
+      {
+        "hour": 5,
+        "predicted_passages": 11
+      },
+      {
+        "hour": 6,
+        "predicted_passages": 11
+      },
+      {
+        "hour": 7,
+        "predicted_passages": 11
+      },
+      {
+        "hour": 8,
+        "predicted_passages": 11
+      },
+      {
+        "hour": 9,
+        "predicted_passages": 10
+      },
+      {
+        "hour": 10,
+        "predicted_passages": 10
+      },
+      {
+        "hour": 11,
+        "predicted_passages": 10
+      },
+      {
+        "hour": 12,
+        "predicted_passages": 10
+      },
+      {
+        "hour": 13,
+        "predicted_passages": 10
+      },
+      {
+        "hour": 14,
+        "predicted_passages": 9
+      },
+      {
+        "hour": 15,
+        "predicted_passages": 9
+      },
+      {
+        "hour": 16,
+        "predicted_passages": 9
+      },
+      {
+        "hour": 17,
+        "predicted_passages": 9
+      },
+      {
+        "hour": 18,
+        "predicted_passages": 8
+      },
+      {
+        "hour": 19,
+        "predicted_passages": 8
+      },
+      {
+        "hour": 20,
+        "predicted_passages": 8
+      },
+      {
+        "hour": 21,
+        "predicted_passages": 8
+      },
+      {
+        "hour": 22,
+        "predicted_passages": 8
+      },
+      {
+        "hour": 23,
+        "predicted_passages": 7
+      }
+    ]
+  },
+  {
+    "mode": "Métro",
+    "algorithm": "Linear Regression (OLS)",
+    "slope": -0.2695,
+    "intercept": 22.4241,
+    "r2": 0.0307,
+    "training_points": 210,
+    "predicted_peak_hour": 0,
+    "predicted_peak_passages": 22,
+    "hourly_predictions": [
+      {
+        "hour": 0,
+        "predicted_passages": 22
+      },
+      {
+        "hour": 1,
+        "predicted_passages": 22
+      },
+      {
+        "hour": 2,
+        "predicted_passages": 22
+      },
+      {
+        "hour": 3,
+        "predicted_passages": 22
+      },
+      {
+        "hour": 4,
+        "predicted_passages": 21
+      },
+      {
+        "hour": 5,
+        "predicted_passages": 21
+      },
+      {
+        "hour": 6,
+        "predicted_passages": 21
+      },
+      {
+        "hour": 7,
+        "predicted_passages": 21
+      },
+      {
+        "hour": 8,
+        "predicted_passages": 20
+      },
+      {
+        "hour": 9,
+        "predicted_passages": 20
+      },
+      {
+        "hour": 10,
+        "predicted_passages": 20
+      },
+      {
+        "hour": 11,
+        "predicted_passages": 19
+      },
+      {
+        "hour": 12,
+        "predicted_passages": 19
+      },
+      {
+        "hour": 13,
+        "predicted_passages": 19
+      },
+      {
+        "hour": 14,
+        "predicted_passages": 19
+      },
+      {
+        "hour": 15,
+        "predicted_passages": 18
+      },
+      {
+        "hour": 16,
+        "predicted_passages": 18
+      },
+      {
+        "hour": 17,
+        "predicted_passages": 18
+      },
+      {
+        "hour": 18,
+        "predicted_passages": 18
+      },
+      {
+        "hour": 19,
+        "predicted_passages": 17
+      },
+      {
+        "hour": 20,
+        "predicted_passages": 17
+      },
+      {
+        "hour": 21,
+        "predicted_passages": 17
+      },
+      {
+        "hour": 22,
+        "predicted_passages": 16
+      },
+      {
+        "hour": 23,
+        "predicted_passages": 16
+      }
+    ]
+  },
+  {
+    "mode": "Train",
+    "algorithm": "Linear Regression (OLS)",
+    "slope": -0.0324,
+    "intercept": 7.4771,
+    "r2": 0.0006,
+    "training_points": 203,
+    "predicted_peak_hour": 0,
+    "predicted_peak_passages": 7,
+    "hourly_predictions": [
+      {
+        "hour": 0,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 1,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 2,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 3,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 4,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 5,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 6,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 7,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 8,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 9,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 10,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 11,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 12,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 13,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 14,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 15,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 16,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 17,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 18,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 19,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 20,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 21,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 22,
+        "predicted_passages": 7
+      },
+      {
+        "hour": 23,
+        "predicted_passages": 7
+      }
+    ]
+  },
+  {
+    "mode": "Bus",
+    "algorithm": "Linear Regression (OLS)",
+    "slope": -0.0058,
+    "intercept": 3.3358,
+    "r2": 0.0002,
+    "training_points": 9404,
+    "predicted_peak_hour": 0,
+    "predicted_peak_passages": 3,
+    "hourly_predictions": [
+      {
+        "hour": 0,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 1,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 2,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 3,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 4,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 5,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 6,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 7,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 8,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 9,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 10,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 11,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 12,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 13,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 14,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 15,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 16,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 17,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 18,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 19,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 20,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 21,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 22,
+        "predicted_passages": 3
+      },
+      {
+        "hour": 23,
+        "predicted_passages": 3
+      }
+    ]
+  }
+]

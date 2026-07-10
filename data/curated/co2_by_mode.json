@@ -1,0 +1,17 @@
+[
+  {
+    "mode": "metro",
+    "avg_co2e_g_per_passenger_km": 3.8,
+    "lines": 16
+  },
+  {
+    "mode": "rail",
+    "avg_co2e_g_per_passenger_km": 14.78,
+    "lines": 26
+  },
+  {
+    "mode": "tram",
+    "avg_co2e_g_per_passenger_km": 3.22,
+    "lines": 13
+  }
+]

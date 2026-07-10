@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-07-10T11:15:20.584719+00:00",
+  "rows": {
+    "lines": 2139,
+    "stops": 6000,
+    "offer": 10000,
+    "validation_profiles": 10000,
+    "daily_validations": 10000,
+    "weather_days": 91
+  },
+  "ml": {
+    "anomaly_detection": {
+      "algorithm": "Isolation Forest (scikit-learn)",
+      "contamination": 0.05,
+      "n_estimators": 100,
+      "anomalies_found": 50
+    },
+    "service_prediction": {
+      "algorithm": "Linear Regression OLS (scikit-learn)",
+      "models_trained": 4,
+      "best_r2": 0.0939
+    }
+  },
+  "busiest_stop": {
+    "stop_name": "Gare du Nord",
+    "city": "Paris 10e Arrondissement",
+    "passages": 110,
+    "lat": 48.88230685842714,
+    "lon": 2.356693437528564
+  },
+  "busiest_station": {
+    "station": "SAINT-LAZARE",
+    "validations": 568915
+  },
+  "strongest_mode_by_offer": {
+    "mode": "Bus",
+    "passages": 30603,
+    "stop_count": 7353,
+    "line_count": 1292
+  }
+}

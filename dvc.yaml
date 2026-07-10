@@ -1,0 +1,27 @@
+stages:
+  ingest:
+    cmd: python scripts/ingest.py
+    deps:
+      - config/sources.json
+      - scripts/ingest.py
+    outs:
+      - data/raw
+
+  transform:
+    cmd: python scripts/transform.py
+    deps:
+      - data/raw
+      - data/local/offer_by_hour.csv
+      - data/local/co2_emissions_by_line.csv
+      - scripts/transform.py
+      - scripts/ml.py
+    outs:
+      - data/staging
+      - data/curated
+
+  check:
+    cmd: python scripts/check.py
+    deps:
+      - data/staging
+      - data/curated
+      - scripts/check.py

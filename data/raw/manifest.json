@@ -1,0 +1,57 @@
+{
+  "raw_storage": "Local files mirrored to S3/MinIO by docker-compose",
+  "generated_at": "2026-07-10T11:14:20.997532+00:00",
+  "file_datasets": [
+    {
+      "name": "offer_by_hour",
+      "type": "local_csv",
+      "file": "data/local/offer_by_hour.csv",
+      "description": "Dataset fichier local : offre de transport par arrêt, ligne et tranche horaire."
+    },
+    {
+      "name": "co2_emissions_by_line",
+      "type": "local_csv",
+      "file": "data/local/co2_emissions_by_line.csv",
+      "description": "Dataset fichier local : facteurs d'émission CO2e par ligne et par mode."
+    }
+  ],
+  "idfm_datasets": [
+    {
+      "name": "lines",
+      "dataset_id": "referentiel-des-lignes",
+      "total_available": 2139,
+      "stored_records": 2139
+    },
+    {
+      "name": "stops",
+      "dataset_id": "arrets",
+      "total_available": 37961,
+      "stored_records": 6000
+    },
+    {
+      "name": "validation_profiles",
+      "dataset_id": "validations-reseau-ferre-profils-horaires-par-jour-type-4eme-trimestre",
+      "total_available": 86078,
+      "stored_records": 10000
+    },
+    {
+      "name": "daily_validations",
+      "dataset_id": "validations-reseau-ferre-nombre-validations-par-jour-2eme-trimestre",
+      "total_available": 474206,
+      "stored_records": 10000
+    },
+    {
+      "name": "quality",
+      "dataset_id": "indicateurs-de-perception-qs",
+      "total_available": 114,
+      "stored_records": 114
+    }
+  ],
+  "api_sources": [
+    {
+      "name": "weather_paris_2025_q2",
+      "provider": "Open-Meteo",
+      "file": "data/raw/api/weather_paris_2025_q2.json"
+    }
+  ]
+}

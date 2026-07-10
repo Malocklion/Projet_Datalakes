@@ -1,0 +1,914 @@
+[
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01743",
+    "line_name": "RER B",
+    "year": "2024",
+    "score": 73.4439
+  },
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01729",
+    "line_name": "RER E",
+    "year": "2024",
+    "score": 76.2664
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01738",
+    "line_name": "Ligne K",
+    "year": "2024",
+    "score": 82.2709
+  },
+  {
+    "operator": "RATP",
+    "mode": "RER",
+    "line_id": "C01743",
+    "line_name": "RER B",
+    "year": "2024",
+    "score": 80.9101
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01375",
+    "line_name": "Métro 5",
+    "year": "2024",
+    "score": 86.9954
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01377;C01387",
+    "line_name": "Métro 7/7bis",
+    "year": "2024",
+    "score": 82.0983
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01379",
+    "line_name": "Métro 9",
+    "year": "2024",
+    "score": 86.3719
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01684",
+    "line_name": "Tramway T5",
+    "year": "2024",
+    "score": 89.7906
+  },
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01743",
+    "line_name": "RER B",
+    "year": "2025",
+    "score": 76.4042
+  },
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01729",
+    "line_name": "RER E",
+    "year": "2025",
+    "score": 76.7058
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01740",
+    "line_name": "Ligne R",
+    "year": "2025",
+    "score": 81.6288
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Tram-train",
+    "line_id": "C01843",
+    "line_name": "Ligne T4",
+    "year": "2025",
+    "score": 80.472
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01382",
+    "line_name": "Métro 12",
+    "year": "2025",
+    "score": 86.4871
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01374",
+    "line_name": "Métro 4",
+    "year": "2025",
+    "score": 89.4726
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01377;C01387",
+    "line_name": "Métro 7/7bis",
+    "year": "2025",
+    "score": 82.5923
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01379",
+    "line_name": "Métro 9",
+    "year": "2025",
+    "score": 88.224
+  },
+  {
+    "operator": "Transdev",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 84.1
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 78.2
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 79.3
+  },
+  {
+    "operator": "RATP Cap",
+    "mode": "Tramway",
+    "line_id": "C02528",
+    "line_name": "Tramway T10",
+    "year": "2025",
+    "score": 84.4
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01730",
+    "line_name": "Ligne H",
+    "year": "2024",
+    "score": 81.4952
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01737",
+    "line_name": "Ligne L",
+    "year": "2024",
+    "score": 83.4098
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01730",
+    "line_name": "Ligne P",
+    "year": "2024",
+    "score": 78.876
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01741",
+    "line_name": "Ligne U",
+    "year": "2024",
+    "score": 82.7547
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Tram-train",
+    "line_id": "C01843",
+    "line_name": "Ligne T4",
+    "year": "2024",
+    "score": 81.7748
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01382",
+    "line_name": "Métro 12",
+    "year": "2024",
+    "score": 87.5346
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01384",
+    "line_name": "Métro 14",
+    "year": "2024",
+    "score": 93.2357
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01372",
+    "line_name": "Métro 2",
+    "year": "2024",
+    "score": 86.1005
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01373;C01386",
+    "line_name": "Métro 3/3bis",
+    "year": "2024",
+    "score": 86.8065
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01389",
+    "line_name": "Tramway T1",
+    "year": "2024",
+    "score": 74.6833
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01679",
+    "line_name": "Tramway T3b",
+    "year": "2024",
+    "score": 85.3862
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01774",
+    "line_name": "Tramway T7",
+    "year": "2024",
+    "score": 90.3855
+  },
+  {
+    "operator": "Lacroix-Savac",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 83.3324600040161
+  },
+  {
+    "operator": "Transdev",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 85.949944602546
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 76.29492601943521
+  },
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01728",
+    "line_name": "RER D",
+    "year": "2025",
+    "score": 73.5287
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01730",
+    "line_name": "Ligne H",
+    "year": "2025",
+    "score": 83.2501
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01741",
+    "line_name": "Ligne U",
+    "year": "2025",
+    "score": 84.1377
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01371",
+    "line_name": "Métro 1",
+    "year": "2025",
+    "score": 92.2443
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01380",
+    "line_name": "Métro 10",
+    "year": "2025",
+    "score": 86.2079
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01383",
+    "line_name": "Métro 13",
+    "year": "2025",
+    "score": 81.2573
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01684",
+    "line_name": "Tramway T5",
+    "year": "2025",
+    "score": 89.9541
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01794",
+    "line_name": "Tramway T6",
+    "year": "2025",
+    "score": 91.4191
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01774",
+    "line_name": "Tramway T7",
+    "year": "2025",
+    "score": 91.2811
+  },
+  {
+    "operator": "Lacroix-Savac",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 85.1
+  },
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01728",
+    "line_name": "RER D",
+    "year": "2024",
+    "score": 73.6797
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01731",
+    "line_name": "Ligne J",
+    "year": "2024",
+    "score": 79.8362
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01736",
+    "line_name": "Ligne N",
+    "year": "2024",
+    "score": 84.0545
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Tram-train",
+    "line_id": "C02529",
+    "line_name": "Ligne T12",
+    "year": "2024",
+    "score": 76.7156
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01371",
+    "line_name": "Métro 1",
+    "year": "2024",
+    "score": 90.5663
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 77.62565260147551
+  },
+  {
+    "operator": "Transdev",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 83.43556582346659
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 77.7633917454711
+  },
+  {
+    "operator": "RATP Cap IDF",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 83.488989241959
+  },
+  {
+    "operator": "Lacroix-Savac",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 82.08995107180141
+  },
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01742",
+    "line_name": "RER A",
+    "year": "2025",
+    "score": 81.169
+  },
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01727",
+    "line_name": "RER C",
+    "year": "2025",
+    "score": 78.2981
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01731",
+    "line_name": "Ligne J",
+    "year": "2025",
+    "score": 81.4333
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01737",
+    "line_name": "Ligne L",
+    "year": "2025",
+    "score": 84.5454
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01372",
+    "line_name": "Métro 2",
+    "year": "2025",
+    "score": 88.5014
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01375",
+    "line_name": "Métro 5",
+    "year": "2025",
+    "score": 87.7101
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01378",
+    "line_name": "Métro 8",
+    "year": "2025",
+    "score": 82.7325
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01391",
+    "line_name": "Tramway T3a",
+    "year": "2025",
+    "score": 86.6314
+  },
+  {
+    "operator": "RATP",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 85.8576
+  },
+  {
+    "operator": "Transdev",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 88.2
+  },
+  {
+    "operator": "Transdev",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 78.9
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 81.0
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 71.5
+  },
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01742",
+    "line_name": "RER A",
+    "year": "2024",
+    "score": 80.3285
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Tram-train",
+    "line_id": "C01999",
+    "line_name": "Ligne T11",
+    "year": "2024",
+    "score": 88.5082
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01381",
+    "line_name": "Métro 11",
+    "year": "2024",
+    "score": 87.596
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01390",
+    "line_name": "Tramway T2",
+    "year": "2024",
+    "score": 88.0739
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01391",
+    "line_name": "Tramway T3a",
+    "year": "2024",
+    "score": 88.8281
+  },
+  {
+    "operator": "RATP",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 84.6134
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 78.3276493917487
+  },
+  {
+    "operator": "Transdev",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 77.5673841198153
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 84.5498444208359
+  },
+  {
+    "operator": "Lacroix-Savac",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 82.659694292118
+  },
+  {
+    "operator": "Transdev",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 85.9871659582204
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Tramway",
+    "line_id": "C02317",
+    "line_name": "Tramway T9",
+    "year": "2024",
+    "score": 86.4122048953108
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01738",
+    "line_name": "Ligne N",
+    "year": "2025",
+    "score": 85.7746
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Tram-train",
+    "line_id": "C02344",
+    "line_name": "Ligne T13",
+    "year": "2025",
+    "score": 87.105
+  },
+  {
+    "operator": "RATP",
+    "mode": "RER",
+    "line_id": "C01743",
+    "line_name": "RER B",
+    "year": "2025",
+    "score": 81.7525
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01384",
+    "line_name": "Métro 14",
+    "year": "2025",
+    "score": 92.6308
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01376",
+    "line_name": "Métro 6",
+    "year": "2025",
+    "score": 86.8199
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01389",
+    "line_name": "Tramway T1",
+    "year": "2025",
+    "score": 81.6701
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01390",
+    "line_name": "Tramway T2",
+    "year": "2025",
+    "score": 89.3448
+  },
+  {
+    "operator": "RATP",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 85.43
+  },
+  {
+    "operator": "Lacroix-Savac",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 80.8
+  },
+  {
+    "operator": "Transdev",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 85.0
+  },
+  {
+    "operator": "SNCF",
+    "mode": "RER",
+    "line_id": "C01727",
+    "line_name": "RER C",
+    "year": "2024",
+    "score": 75.9945
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01731",
+    "line_name": "Ligne R",
+    "year": "2024",
+    "score": 81.4015
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Tram-train",
+    "line_id": "C02344",
+    "line_name": "Ligne T13",
+    "year": "2024",
+    "score": 84.2834
+  },
+  {
+    "operator": "RATP",
+    "mode": "RER",
+    "line_id": "C01742",
+    "line_name": "RER A",
+    "year": "2024",
+    "score": 85.098
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01380",
+    "line_name": "Métro 10",
+    "year": "2024",
+    "score": 84.3761
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01383",
+    "line_name": "Métro 13",
+    "year": "2024",
+    "score": 79.0443
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01374",
+    "line_name": "Métro 4",
+    "year": "2024",
+    "score": 87.8328
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01376",
+    "line_name": "Métro 6",
+    "year": "2024",
+    "score": 88.1322
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01378",
+    "line_name": "Métro 8",
+    "year": "2024",
+    "score": 80.3378
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01794",
+    "line_name": "Tramway T6",
+    "year": "2024",
+    "score": 90.8948
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01795",
+    "line_name": "Tramway T8",
+    "year": "2024",
+    "score": 88.8517
+  },
+  {
+    "operator": "RATP",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2024",
+    "score": 84.0927
+  },
+  {
+    "operator": "RATP Cap IDF",
+    "mode": "Tramway",
+    "line_id": "C02528",
+    "line_name": "Tramway T10",
+    "year": "2024",
+    "score": 92.0155205418446
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01736",
+    "line_name": "Ligne K",
+    "year": "2025",
+    "score": 83.0681
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Train",
+    "line_id": "C01739",
+    "line_name": "Ligne P",
+    "year": "2025",
+    "score": 79.0285
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Tram-train",
+    "line_id": "C01999",
+    "line_name": "Ligne T11",
+    "year": "2025",
+    "score": 86.9578
+  },
+  {
+    "operator": "SNCF",
+    "mode": "Tram-train",
+    "line_id": "C02529",
+    "line_name": "Ligne T12",
+    "year": "2025",
+    "score": 79.8987
+  },
+  {
+    "operator": "RATP",
+    "mode": "RER",
+    "line_id": "C01742",
+    "line_name": "RER A",
+    "year": "2025",
+    "score": 86.6666
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01381",
+    "line_name": "Métro 11",
+    "year": "2025",
+    "score": 90.4681
+  },
+  {
+    "operator": "RATP",
+    "mode": "Métro",
+    "line_id": "C01373;C01386",
+    "line_name": "Métro 3/3bis",
+    "year": "2025",
+    "score": 87.8672
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01679",
+    "line_name": "Tramway T3b",
+    "year": "2025",
+    "score": 87.3441
+  },
+  {
+    "operator": "RATP",
+    "mode": "Tramway",
+    "line_id": "C01795",
+    "line_name": "Tramway T8",
+    "year": "2025",
+    "score": 87.7134
+  },
+  {
+    "operator": "Lacroix-Savac",
+    "mode": "Bus",
+    "line_id": null,
+    "line_name": null,
+    "year": "2025",
+    "score": 84.4
+  },
+  {
+    "operator": "Keolis",
+    "mode": "Tramway",
+    "line_id": "C02317",
+    "line_name": "Tramway T9",
+    "year": "2025",
+    "score": 85.0
+  }
+]

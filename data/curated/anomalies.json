@@ -1,0 +1,502 @@
+[
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 1.0,
+    "is_anomaly": "True",
+    "line": "TER Bourgogne - Franche-Comté",
+    "stop": "Joigny",
+    "city": "Joigny",
+    "hour": 19,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.9228,
+    "is_anomaly": "True",
+    "line": "TER Bourgogne - Franche-Comté",
+    "stop": "Champigny-sur-Yonne",
+    "city": "Champigny",
+    "hour": 23,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.9048,
+    "is_anomaly": "True",
+    "line": "3504",
+    "stop": "Jean Moulin",
+    "city": "Nemours",
+    "hour": 8,
+    "passages": 9
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8952,
+    "is_anomaly": "True",
+    "line": "R",
+    "stop": "Montereau",
+    "city": "Montereau-Fault-Yonne",
+    "hour": 21,
+    "passages": 4
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8844,
+    "is_anomaly": "True",
+    "line": "R",
+    "stop": "Gare de Montereau Quai 11",
+    "city": "Montereau-Fault-Yonne",
+    "hour": 25,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8752,
+    "is_anomaly": "True",
+    "line": "A",
+    "stop": "Nanterre Préfecture",
+    "city": "Nanterre",
+    "hour": 19,
+    "passages": 41
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8654,
+    "is_anomaly": "True",
+    "line": "R",
+    "stop": "Ferrières - Fontenay",
+    "city": "Fontenay-sur-Loing",
+    "hour": 23,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8645,
+    "is_anomaly": "True",
+    "line": "3250",
+    "stop": "Briotte",
+    "city": "Villenauxe-la-Petite",
+    "hour": 6,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8596,
+    "is_anomaly": "True",
+    "line": "R",
+    "stop": "Gare Morêt / Veneux-les-Sablons",
+    "city": "Moret-Loing-et-Orvanne",
+    "hour": 24,
+    "passages": 3
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8507,
+    "is_anomaly": "True",
+    "line": "3202",
+    "stop": "Briotte",
+    "city": "Villenauxe-la-Petite",
+    "hour": 7,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8501,
+    "is_anomaly": "True",
+    "line": "3202",
+    "stop": "Place Mérot",
+    "city": "Fontaine-Fourches",
+    "hour": 10,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8486,
+    "is_anomaly": "True",
+    "line": "34",
+    "stop": "Office du Tourisme",
+    "city": "Souppes-sur-Loing",
+    "hour": 19,
+    "passages": 5
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8408,
+    "is_anomaly": "True",
+    "line": "3513",
+    "stop": "Les Bordes",
+    "city": "Bransles",
+    "hour": 19,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8376,
+    "is_anomaly": "True",
+    "line": "3306",
+    "stop": "Bord de l'Yonne",
+    "city": "Misy-sur-Yonne",
+    "hour": 17,
+    "passages": 2
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8374,
+    "is_anomaly": "True",
+    "line": "3301",
+    "stop": "Eglise",
+    "city": "Montereau-Fault-Yonne",
+    "hour": 20,
+    "passages": 3
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8369,
+    "is_anomaly": "True",
+    "line": "Soirée Montereau Sud",
+    "stop": "Maison Rouge",
+    "city": "Varennes-sur-Seine",
+    "hour": 24,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8314,
+    "is_anomaly": "True",
+    "line": "7820",
+    "stop": "Hôpital François Quesnay",
+    "city": "Mantes-la-Jolie",
+    "hour": 6,
+    "passages": 12
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8266,
+    "is_anomaly": "True",
+    "line": "3301",
+    "stop": "Molière",
+    "city": "Montereau-Fault-Yonne",
+    "hour": 4,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8243,
+    "is_anomaly": "True",
+    "line": "3211",
+    "stop": "Centre",
+    "city": "Melz-sur-Seine",
+    "hour": 20,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8233,
+    "is_anomaly": "True",
+    "line": "3306",
+    "stop": "Saint-Donain",
+    "city": "Marolles-sur-Seine",
+    "hour": 17,
+    "passages": 3
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.82,
+    "is_anomaly": "True",
+    "line": "3505",
+    "stop": "Avenue de Lyon",
+    "city": "Nemours",
+    "hour": 5,
+    "passages": 3
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8192,
+    "is_anomaly": "True",
+    "line": "3",
+    "stop": "Villiers",
+    "city": "Paris 8e Arrondissement",
+    "hour": 8,
+    "passages": 34
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8178,
+    "is_anomaly": "True",
+    "line": "13",
+    "stop": "Champs-Élysées - Clemenceau",
+    "city": "Paris 8e Arrondissement",
+    "hour": 18,
+    "passages": 35
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.814,
+    "is_anomaly": "True",
+    "line": "95-04",
+    "stop": "Pont Rû",
+    "city": "Ambleville",
+    "hour": 5,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8131,
+    "is_anomaly": "True",
+    "line": "B",
+    "stop": "La Courneuve - Aubervilliers",
+    "city": "La Courneuve",
+    "hour": 7,
+    "passages": 34
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8131,
+    "is_anomaly": "True",
+    "line": "R",
+    "stop": "Montargis",
+    "city": "Montargis",
+    "hour": 9,
+    "passages": 2
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8113,
+    "is_anomaly": "True",
+    "line": "13",
+    "stop": "Malakoff - Plateau de Vanves",
+    "city": "Malakoff",
+    "hour": 7,
+    "passages": 35
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8104,
+    "is_anomaly": "True",
+    "line": "3319",
+    "stop": "Ecole",
+    "city": "Flagy",
+    "hour": 18,
+    "passages": 2
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8104,
+    "is_anomaly": "True",
+    "line": "Soirée Montereau Nord",
+    "stop": "Rue de Provins",
+    "city": "Montereau-Fault-Yonne",
+    "hour": 23,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.808,
+    "is_anomaly": "True",
+    "line": "A",
+    "stop": "Charles de Gaulle - Etoile",
+    "city": "Paris 17e Arrondissement",
+    "hour": 6,
+    "passages": 30
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8071,
+    "is_anomaly": "True",
+    "line": "3543",
+    "stop": "Sonville",
+    "city": "Chaintreaux",
+    "hour": 19,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8033,
+    "is_anomaly": "True",
+    "line": "13",
+    "stop": "Malakoff - Rue Etienne Dolet",
+    "city": "Malakoff",
+    "hour": 7,
+    "passages": 34
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8028,
+    "is_anomaly": "True",
+    "line": "7707",
+    "stop": "Les Frelons",
+    "city": "Jutigny",
+    "hour": 19,
+    "passages": 2
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8025,
+    "is_anomaly": "True",
+    "line": "13",
+    "stop": "Châtillon-Montrouge",
+    "city": "Châtillon",
+    "hour": 18,
+    "passages": 36
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8021,
+    "is_anomaly": "True",
+    "line": "3302",
+    "stop": "Mairie",
+    "city": "Montereau-Fault-Yonne",
+    "hour": 21,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.8014,
+    "is_anomaly": "True",
+    "line": "3208",
+    "stop": "Delort",
+    "city": "Provins",
+    "hour": 17,
+    "passages": 4
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7995,
+    "is_anomaly": "True",
+    "line": "P",
+    "stop": "Longueville",
+    "city": "Longueville",
+    "hour": 6,
+    "passages": 2
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7983,
+    "is_anomaly": "True",
+    "line": "13",
+    "stop": "Porte de Vanves",
+    "city": "Paris 14e Arrondissement",
+    "hour": 17,
+    "passages": 36
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7981,
+    "is_anomaly": "True",
+    "line": "Soirée Nemours",
+    "stop": "Perthuis",
+    "city": "Nemours",
+    "hour": 23,
+    "passages": 2
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.797,
+    "is_anomaly": "True",
+    "line": "3504",
+    "stop": "Pierre et Marie Curie",
+    "city": "Nemours",
+    "hour": 20,
+    "passages": 4
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7954,
+    "is_anomaly": "True",
+    "line": "Soirée Nemours",
+    "stop": "Les Blés d'Or",
+    "city": "Nemours",
+    "hour": 23,
+    "passages": 2
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.795,
+    "is_anomaly": "True",
+    "line": "3",
+    "stop": "Pont de Levallois - Bécon",
+    "city": "Levallois-Perret",
+    "hour": 16,
+    "passages": 29
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7947,
+    "is_anomaly": "True",
+    "line": "3541",
+    "stop": "Moulin de la Tour",
+    "city": "Voulx",
+    "hour": 8,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.792,
+    "is_anomaly": "True",
+    "line": "7",
+    "stop": "Corentin Cariou",
+    "city": "Paris 19e Arrondissement",
+    "hour": 19,
+    "passages": 30
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7907,
+    "is_anomaly": "True",
+    "line": "3201",
+    "stop": "Gare de Longueville",
+    "city": "Longueville",
+    "hour": 18,
+    "passages": 2
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7887,
+    "is_anomaly": "True",
+    "line": "A",
+    "stop": "Vincennes",
+    "city": "Vincennes",
+    "hour": 20,
+    "passages": 31
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7886,
+    "is_anomaly": "True",
+    "line": "3208",
+    "stop": "Centre Commercial Val du Châtel",
+    "city": "Provins",
+    "hour": 18,
+    "passages": 4
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7881,
+    "is_anomaly": "True",
+    "line": "3432",
+    "stop": "Mairie",
+    "city": "Ville-Saint-Jacques",
+    "hour": 19,
+    "passages": 1
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7859,
+    "is_anomaly": "True",
+    "line": "9",
+    "stop": "Iéna",
+    "city": "Paris 16e Arrondissement",
+    "hour": 18,
+    "passages": 30
+  },
+  {
+    "type": "isolation_forest",
+    "anomaly_score": 0.7859,
+    "is_anomaly": "True",
+    "line": "3212",
+    "stop": "Quartier de Lattre",
+    "city": "Sourdun",
+    "hour": 15,
+    "passages": 1
+  }
+]

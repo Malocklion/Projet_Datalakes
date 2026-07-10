@@ -1,0 +1,82 @@
+[
+  {
+    "station": "SAINT-LAZARE",
+    "validations": 568915
+  },
+  {
+    "station": "GARE DE LYON",
+    "validations": 305746
+  },
+  {
+    "station": "CHATELET",
+    "validations": 254265
+  },
+  {
+    "station": "LA DEFENSE",
+    "validations": 215886
+  },
+  {
+    "station": "MONTPARNASSE",
+    "validations": 200530
+  },
+  {
+    "station": "LES HALLES",
+    "validations": 151295
+  },
+  {
+    "station": "GARE DE L'EST",
+    "validations": 142688
+  },
+  {
+    "station": "CH.D.G.ETOILE",
+    "validations": 105372
+  },
+  {
+    "station": "OPERA",
+    "validations": 104350
+  },
+  {
+    "station": "HOTEL DE VILLE",
+    "validations": 97259
+  },
+  {
+    "station": "BIBLIOTHEQUE",
+    "validations": 96521
+  },
+  {
+    "station": "GARE DU NORD",
+    "validations": 95049
+  },
+  {
+    "station": "BELLEVILLE",
+    "validations": 78745
+  },
+  {
+    "station": "GARE D'AUSTER.",
+    "validations": 77562
+  },
+  {
+    "station": "VAL D.FONTENAY",
+    "validations": 77432
+  },
+  {
+    "station": "SAINT-MICHEL NOTRE DAME",
+    "validations": 76681
+  },
+  {
+    "station": "PLACE CLICHY",
+    "validations": 71475
+  },
+  {
+    "station": "REPUBLIQUE",
+    "validations": 67855
+  },
+  {
+    "station": "MAIRIE D.MONT",
+    "validations": 64170
+  },
+  {
+    "station": "SAINT-MICHEL",
+    "validations": 61704
+  }
+]

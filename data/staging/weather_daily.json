@@ -1,0 +1,639 @@
+[
+  {
+    "date": "2025-04-01",
+    "temperature_mean": 9.1,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 24.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-02",
+    "temperature_mean": 11.1,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 17.1,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-03",
+    "temperature_mean": 13.8,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.2,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-04",
+    "temperature_mean": 15.8,
+    "precipitation_sum": 0.1,
+    "wind_speed_max": 13.9,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-05",
+    "temperature_mean": 15.8,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.6,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-06",
+    "temperature_mean": 12.9,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.6,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-07",
+    "temperature_mean": 10.6,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 9.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-08",
+    "temperature_mean": 11.6,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 9.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-09",
+    "temperature_mean": 12.3,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 16.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-10",
+    "temperature_mean": 10.8,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 12.5,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-11",
+    "temperature_mean": 13.6,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 11.5,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-12",
+    "temperature_mean": 14.7,
+    "precipitation_sum": 3.2,
+    "wind_speed_max": 19.3,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-04-13",
+    "temperature_mean": 14.3,
+    "precipitation_sum": 3.1,
+    "wind_speed_max": 15.5,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-04-14",
+    "temperature_mean": 13.7,
+    "precipitation_sum": 0.1,
+    "wind_speed_max": 13.3,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-15",
+    "temperature_mean": 14.4,
+    "precipitation_sum": 2.8,
+    "wind_speed_max": 19.1,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-04-16",
+    "temperature_mean": 11.3,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 11.3,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-17",
+    "temperature_mean": 12.0,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 12.2,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-18",
+    "temperature_mean": 12.8,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 18.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-19",
+    "temperature_mean": 13.8,
+    "precipitation_sum": 4.0,
+    "wind_speed_max": 17.0,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-04-20",
+    "temperature_mean": 13.2,
+    "precipitation_sum": 3.3,
+    "wind_speed_max": 16.8,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-04-21",
+    "temperature_mean": 12.1,
+    "precipitation_sum": 2.0,
+    "wind_speed_max": 11.9,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-04-22",
+    "temperature_mean": 12.3,
+    "precipitation_sum": 0.1,
+    "wind_speed_max": 7.9,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-23",
+    "temperature_mean": 11.1,
+    "precipitation_sum": 8.6,
+    "wind_speed_max": 19.5,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-04-24",
+    "temperature_mean": 12.3,
+    "precipitation_sum": 0.9,
+    "wind_speed_max": 12.6,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-25",
+    "temperature_mean": 11.6,
+    "precipitation_sum": 0.5,
+    "wind_speed_max": 10.3,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-26",
+    "temperature_mean": 13.4,
+    "precipitation_sum": 0.2,
+    "wind_speed_max": 13.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-27",
+    "temperature_mean": 15.5,
+    "precipitation_sum": 0.4,
+    "wind_speed_max": 12.8,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-28",
+    "temperature_mean": 16.9,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 13.1,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-29",
+    "temperature_mean": 19.1,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 13.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-30",
+    "temperature_mean": 21.3,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 11.0,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-01",
+    "temperature_mean": 22.6,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.6,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-02",
+    "temperature_mean": 22.6,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.3,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-03",
+    "temperature_mean": 19.0,
+    "precipitation_sum": 13.4,
+    "wind_speed_max": 16.0,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-05-04",
+    "temperature_mean": 12.3,
+    "precipitation_sum": 0.8,
+    "wind_speed_max": 18.5,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-05",
+    "temperature_mean": 10.1,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 18.2,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-06",
+    "temperature_mean": 11.1,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 20.0,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-07",
+    "temperature_mean": 11.8,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 15.9,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-08",
+    "temperature_mean": 13.2,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 16.1,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-09",
+    "temperature_mean": 14.7,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 16.8,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-10",
+    "temperature_mean": 17.2,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 16.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-11",
+    "temperature_mean": 18.0,
+    "precipitation_sum": 11.5,
+    "wind_speed_max": 13.6,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-05-12",
+    "temperature_mean": 15.8,
+    "precipitation_sum": 1.1,
+    "wind_speed_max": 10.4,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-05-13",
+    "temperature_mean": 15.5,
+    "precipitation_sum": 7.4,
+    "wind_speed_max": 12.0,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-05-14",
+    "temperature_mean": 17.6,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-15",
+    "temperature_mean": 13.6,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 18.5,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-16",
+    "temperature_mean": 14.2,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 15.3,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-17",
+    "temperature_mean": 13.7,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 13.0,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-18",
+    "temperature_mean": 14.5,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 10.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-19",
+    "temperature_mean": 15.8,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 12.9,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-20",
+    "temperature_mean": 18.7,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-21",
+    "temperature_mean": 14.2,
+    "precipitation_sum": 9.1,
+    "wind_speed_max": 14.2,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-05-22",
+    "temperature_mean": 13.4,
+    "precipitation_sum": 0.9,
+    "wind_speed_max": 13.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-23",
+    "temperature_mean": 13.3,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 10.5,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-24",
+    "temperature_mean": 14.4,
+    "precipitation_sum": 1.1,
+    "wind_speed_max": 18.6,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-05-25",
+    "temperature_mean": 16.8,
+    "precipitation_sum": 2.4,
+    "wind_speed_max": 20.1,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-05-26",
+    "temperature_mean": 14.9,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.1,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-27",
+    "temperature_mean": 16.3,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 24.2,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-28",
+    "temperature_mean": 17.0,
+    "precipitation_sum": 4.5,
+    "wind_speed_max": 20.9,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-05-29",
+    "temperature_mean": 18.3,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.0,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-30",
+    "temperature_mean": 22.5,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 9.9,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-05-31",
+    "temperature_mean": 22.1,
+    "precipitation_sum": 4.5,
+    "wind_speed_max": 14.1,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-01",
+    "temperature_mean": 18.8,
+    "precipitation_sum": 0.7,
+    "wind_speed_max": 12.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-02",
+    "temperature_mean": 17.7,
+    "precipitation_sum": 1.4,
+    "wind_speed_max": 10.3,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-03",
+    "temperature_mean": 19.0,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 19.6,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-04",
+    "temperature_mean": 16.5,
+    "precipitation_sum": 2.5,
+    "wind_speed_max": 12.9,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-05",
+    "temperature_mean": 15.8,
+    "precipitation_sum": 12.6,
+    "wind_speed_max": 24.1,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-06",
+    "temperature_mean": 17.0,
+    "precipitation_sum": 6.1,
+    "wind_speed_max": 20.3,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-07",
+    "temperature_mean": 16.2,
+    "precipitation_sum": 4.1,
+    "wind_speed_max": 23.5,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-08",
+    "temperature_mean": 15.2,
+    "precipitation_sum": 6.3,
+    "wind_speed_max": 19.8,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-09",
+    "temperature_mean": 16.1,
+    "precipitation_sum": 0.1,
+    "wind_speed_max": 9.3,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-10",
+    "temperature_mean": 17.9,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 16.6,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-11",
+    "temperature_mean": 20.5,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 12.1,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-12",
+    "temperature_mean": 24.5,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 15.5,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-13",
+    "temperature_mean": 26.0,
+    "precipitation_sum": 5.2,
+    "wind_speed_max": 21.5,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-14",
+    "temperature_mean": 22.8,
+    "precipitation_sum": 10.8,
+    "wind_speed_max": 12.6,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-15",
+    "temperature_mean": 19.1,
+    "precipitation_sum": 0.1,
+    "wind_speed_max": 14.0,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-16",
+    "temperature_mean": 19.3,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 10.2,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-17",
+    "temperature_mean": 22.4,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 12.0,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-18",
+    "temperature_mean": 22.9,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 11.1,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-19",
+    "temperature_mean": 24.7,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 15.5,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-20",
+    "temperature_mean": 25.5,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 13.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-21",
+    "temperature_mean": 27.8,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 12.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-22",
+    "temperature_mean": 26.2,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 11.9,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-23",
+    "temperature_mean": 21.4,
+    "precipitation_sum": 0.1,
+    "wind_speed_max": 21.2,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-24",
+    "temperature_mean": 22.0,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 10.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-25",
+    "temperature_mean": 25.8,
+    "precipitation_sum": 1.0,
+    "wind_speed_max": 16.6,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-26",
+    "temperature_mean": 22.4,
+    "precipitation_sum": 6.6,
+    "wind_speed_max": 18.3,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-06-27",
+    "temperature_mean": 23.3,
+    "precipitation_sum": 0.4,
+    "wind_speed_max": 13.2,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-28",
+    "temperature_mean": 24.0,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 9.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-29",
+    "temperature_mean": 24.3,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 11.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-06-30",
+    "temperature_mean": 27.7,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 11.6,
+    "weather_type": "dry"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "batch_id": "batch_1783683277567",
+  "received_at": "2026-07-10T11:34:37.567183+00:00",
+  "record_count": 1,
+  "records": [
+    {
+      "stop_id": null,
+      "stop_name": "Chatelet",
+      "line_id": null,
+      "line_name": null,
+      "mode": "Metro",
+      "city": null,
+      "hour": 8,
+      "passages": 150,
+      "lat": null,
+      "lon": null
+    }
+  ]
+}

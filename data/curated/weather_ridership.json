@@ -1,0 +1,90 @@
+[
+  {
+    "date": "2025-04-01",
+    "validations": 1352097,
+    "temperature_mean": 9.1,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 24.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-02",
+    "validations": 1488363,
+    "temperature_mean": 11.1,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 17.1,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-03",
+    "validations": 1399082,
+    "temperature_mean": 13.8,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 14.2,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-04",
+    "validations": 1209009,
+    "temperature_mean": 15.8,
+    "precipitation_sum": 0.1,
+    "wind_speed_max": 13.9,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-08",
+    "validations": 527522,
+    "temperature_mean": 11.6,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 9.4,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-09",
+    "validations": 1361074,
+    "temperature_mean": 12.3,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 16.7,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-10",
+    "validations": 1328784,
+    "temperature_mean": 10.8,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 12.5,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-11",
+    "validations": 1459053,
+    "temperature_mean": 13.6,
+    "precipitation_sum": 0.0,
+    "wind_speed_max": 11.5,
+    "weather_type": "dry"
+  },
+  {
+    "date": "2025-04-12",
+    "validations": 1076515,
+    "temperature_mean": 14.7,
+    "precipitation_sum": 3.2,
+    "wind_speed_max": 19.3,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-04-13",
+    "validations": 823116,
+    "temperature_mean": 14.3,
+    "precipitation_sum": 3.1,
+    "wind_speed_max": 15.5,
+    "weather_type": "rainy"
+  },
+  {
+    "date": "2025-04-14",
+    "validations": 681940,
+    "temperature_mean": 13.7,
+    "precipitation_sum": 0.1,
+    "wind_speed_max": 13.3,
+    "weather_type": "dry"
+  }
+]
